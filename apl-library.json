@@ -1,20 +1,20 @@
 {
-  "name": "waylay_sdk_registry_types",
-  "package": "waylay-sdk-registry-types",
-  "version": "1.0.0",
-  "title": "مكتبة waylay_sdk_registry_types — مكتبة waylay للغة APL للغة APL",
-  "description": "مكتبة waylay للغة APL. كلمات عربية للغة APL تلف حزمة waylay.",
-  "entry": "waylay_sdk_registry_types_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "waylay-sdk-registry-types"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "waylay_sdk_registry_types"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-waylay_sdk_registry_types"
+ "name": "waylay_sdk_registry_types",
+ "package": "waylay-sdk-registry-types",
+ "version": "1.0.0",
+ "title": "مكتبة waylay_sdk_registry_types للغة APL",
+ "description": "مكتبة waylay للغة APL. كلمات عربية للغة APL تلف حزمة waylay.",
+ "entry": "waylay_sdk_registry_types_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "waylay-sdk-registry-types"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "waylay_sdk_registry_types"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-waylay_sdk_registry_types"
 }
