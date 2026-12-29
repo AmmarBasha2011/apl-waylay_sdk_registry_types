@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة waylay_sdk_registry_types للغة APL
 
 مكتبة waylay للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `waylay`.
